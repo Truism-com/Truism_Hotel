@@ -33,11 +33,10 @@ class HotelAdapter(private val hotels: List<Hotel>) :
     // Bind data to each ViewHolder
     override fun onBindViewHolder(holder: HotelViewHolder, position: Int) {
         val hotel = hotels[position]
-        val imageRes = 0
-        holder.img.setImageResource(imageRes)
+        holder.img.setImageResource(hotel.imageRes)
         holder.name.text = hotel.name
         holder.price.text = hotel.price
-        holder.rating.rating = Hotel.Companion.rating
+        holder.rating.rating = hotel.rating
 
     }
 
